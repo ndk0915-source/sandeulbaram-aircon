@@ -112,9 +112,7 @@ img { max-width:100%; display:block; }
 .hero-desc { font-size:18px; color:#e0e0e0; margin-bottom: 32px; }
 .hero-buttons { display:flex; gap:16px; }
 .hero-phone {
-  display:block;
-  width: 100%;
-  text-align:center;
+  display:inline-block;
   margin-top: 28px;
   font-size: 28px;
   font-weight: 800;
