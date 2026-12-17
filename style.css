@@ -112,8 +112,10 @@ img { max-width:100%; display:block; }
 .hero-desc { font-size:18px; color:#e0e0e0; margin-bottom: 32px; }
 .hero-buttons { display:flex; gap:16px; }
 .hero-phone {
-  display:inline-block;
-  margin-top: 28px;
+  display:block;
+  width: 100%;
+  text-align:center;
+  margin-top: 48px;
   font-size: 28px;
   font-weight: 800;
   color:#fff;
@@ -438,7 +440,7 @@ img { max-width:100%; display:block; }
   .hero-desc { font-size: 15px; margin-bottom: 24px; }
   .hero-buttons { flex-direction: column; gap: 12px; }
   .hero-buttons .btn { text-align:center; }
-  .hero-phone { font-size: 22px; margin-top: 20px; }
+  .hero-phone { font-size: 22px; margin-top: 32px; }
 
   .section { padding: 48px 0; }
   .section-title { font-size: 24px; }
