@@ -261,6 +261,23 @@ img { max-width:100%; display:block; }
 .about-list li { margin-bottom: 14px; font-weight:600; }
 .about-image img { border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
 
+/* Reviews */
+.reviews {
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.review-card {
+  background:#fff;
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  padding: 28px 24px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+}
+.review-stars { color:#f5a623; font-size: 16px; margin-bottom: 12px; letter-spacing: 2px; }
+.review-text { color: var(--text); font-size: 14px; line-height: 1.7; margin-bottom: 16px; }
+.review-author { color: var(--text-light); font-size: 13px; font-weight:600; }
+
 /* Steps */
 .steps {
   display:flex;
@@ -302,6 +319,36 @@ img { max-width:100%; display:block; }
 .contact-list strong { display:inline-block; width:110px; color:#bbdefb; }
 .section-dark .btn-primary { background:#fff; color: var(--blue-dark); }
 .section-dark .btn-primary:hover { background:#e3f2fd; }
+
+/* Kakao floating button */
+.kakao-float {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  display:flex;
+  align-items:center;
+  gap: 8px;
+  background: #FEE500;
+  color: #3C1E1E;
+  padding: 14px 20px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  z-index: 200;
+  transition: 0.2s;
+}
+.kakao-float:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.28); }
+.kakao-float-icon { font-size: 18px; }
+
+@media (max-width: 600px) {
+  .kakao-float {
+    right: 16px;
+    bottom: 16px;
+    padding: 14px;
+  }
+  .kakao-float-text { display:none; }
+}
 
 /* Lightbox */
 .lightbox {
@@ -357,6 +404,7 @@ img { max-width:100%; display:block; }
   .nav { display:none; }
   .hero h1 { font-size: 32px; }
   .cards { grid-template-columns: repeat(2, 1fr); }
+  .reviews { grid-template-columns: repeat(2, 1fr); }
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .about-grid { grid-template-columns: 1fr; gap: 32px; }
   .steps { flex-direction: column; }
@@ -387,6 +435,9 @@ img { max-width:100%; display:block; }
 
   .cards { grid-template-columns: 1fr; gap: 16px; }
   .card { padding: 24px 20px; }
+
+  .reviews { grid-template-columns: 1fr; gap: 14px; }
+  .review-card { padding: 20px 18px; }
 
   .filter-tabs {
     flex-wrap: nowrap;
