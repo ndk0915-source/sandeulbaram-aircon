@@ -157,6 +157,16 @@ img { max-width:100%; display:block; }
 .card p { color: var(--text-light); font-size: 14px; }
 
 /* Gallery collapse/expand */
+.gallery-group-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--blue-dark);
+  text-align: center;
+  margin-bottom: 20px;
+}
+.gallery-collapse + .gallery-group-title {
+  margin-top: 56px;
+}
 .gallery-cover {
   position: relative;
   max-width: 480px;
