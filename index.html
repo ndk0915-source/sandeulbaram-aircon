@@ -49,37 +49,52 @@
     <h2 class="section-title">시공 사례</h2>
     <p class="section-sub">산들바람 에어컨이 직접 시공한 현장입니다.</p>
 
-    <div class="filter-tabs">
-      <button class="filter-btn active" data-filter="all">전체</button>
-      <button class="filter-btn" data-filter="stand">스탠드형</button>
-      <button class="filter-btn" data-filter="wall">벽걸이형</button>
-      <button class="filter-btn" data-filter="outdoor">실외기·배관</button>
-    </div>
+    <div class="gallery-collapse" id="galleryCollapse">
+      <div class="gallery-cover" id="galleryCover">
+        <img src="images/work1.jpg" alt="시공사진 모아보기">
+        <div class="gallery-cover-overlay">
+          <span class="gallery-cover-count">+5</span>
+          <p>시공사진 6장 모아보기</p>
+          <span class="gallery-cover-arrow">▼</span>
+        </div>
+      </div>
 
-    <div class="gallery">
-      <div class="gallery-item" data-cat="stand">
-        <img src="images/work1.jpg" alt="스탠드형 에어컨 실내기 설치">
-        <p>스탠드형 실내기 설치</p>
-      </div>
-      <div class="gallery-item" data-cat="stand">
-        <img src="images/work3.jpg" alt="스탠드형 에어컨 설치 완료">
-        <p>스탠드형 설치 완료</p>
-      </div>
-      <div class="gallery-item" data-cat="wall">
-        <img src="images/work4.jpg" alt="벽걸이형 에어컨 설치">
-        <p>벽걸이형 실내기 설치</p>
-      </div>
-      <div class="gallery-item" data-cat="outdoor">
-        <img src="images/work2.jpg" alt="에어컨 실외기 배관 작업">
-        <p>실외기 배관 연결 작업</p>
-      </div>
-      <div class="gallery-item" data-cat="outdoor">
-        <img src="images/work5.jpg" alt="에어컨 실외기 설치">
-        <p>실외기 설치</p>
-      </div>
-      <div class="gallery-item" data-cat="outdoor">
-        <img src="images/work6.jpg" alt="에어컨 배관 마감 작업">
-        <p>배관 마감 작업</p>
+      <div class="gallery-expand" id="galleryExpand">
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">전체</button>
+          <button class="filter-btn" data-filter="stand">스탠드형</button>
+          <button class="filter-btn" data-filter="wall">벽걸이형</button>
+          <button class="filter-btn" data-filter="outdoor">실외기·배관</button>
+        </div>
+
+        <div class="gallery">
+          <div class="gallery-item" data-cat="stand">
+            <img src="images/work1.jpg" alt="스탠드형 에어컨 실내기 설치">
+            <p>스탠드형 실내기 설치</p>
+          </div>
+          <div class="gallery-item" data-cat="stand">
+            <img src="images/work3.jpg" alt="스탠드형 에어컨 설치 완료">
+            <p>스탠드형 설치 완료</p>
+          </div>
+          <div class="gallery-item" data-cat="wall">
+            <img src="images/work4.jpg" alt="벽걸이형 에어컨 설치">
+            <p>벽걸이형 실내기 설치</p>
+          </div>
+          <div class="gallery-item" data-cat="outdoor">
+            <img src="images/work2.jpg" alt="에어컨 실외기 배관 작업">
+            <p>실외기 배관 연결 작업</p>
+          </div>
+          <div class="gallery-item" data-cat="outdoor">
+            <img src="images/work5.jpg" alt="에어컨 실외기 설치">
+            <p>실외기 설치</p>
+          </div>
+          <div class="gallery-item" data-cat="outdoor">
+            <img src="images/work6.jpg" alt="에어컨 배관 마감 작업">
+            <p>배관 마감 작업</p>
+          </div>
+        </div>
+
+        <button class="gallery-close" id="galleryClose">접기 ▲</button>
       </div>
     </div>
   </div>

@@ -14,4 +14,19 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   });
+
+  const galleryCollapse = document.getElementById("galleryCollapse");
+  const galleryCover = document.getElementById("galleryCover");
+  const galleryClose = document.getElementById("galleryClose");
+
+  if (galleryCollapse && galleryCover && galleryClose) {
+    galleryCover.addEventListener("click", () => {
+      galleryCollapse.classList.add("open");
+    });
+
+    galleryClose.addEventListener("click", () => {
+      galleryCollapse.classList.remove("open");
+      galleryCollapse.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
 });
