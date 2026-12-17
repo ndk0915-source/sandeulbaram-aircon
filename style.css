@@ -115,6 +115,7 @@ img { max-width:100%; display:block; }
   display:block;
   width: 100%;
   text-align:center;
+  transform: translateX(-6ch);
   margin-top: 48px;
   font-size: 28px;
   font-weight: 800;
