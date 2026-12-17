@@ -313,6 +313,7 @@ img { max-width:100%; display:block; }
   align-items:center;
   justify-content:center;
   padding: 24px;
+  overflow: hidden;
   cursor: zoom-out;
 }
 .lightbox.open { display:flex; }
@@ -322,8 +323,12 @@ img { max-width:100%; display:block; }
   width: auto;
   border-radius: 8px;
   box-shadow: 0 10px 40px rgba(0,0,0,0.5);
-  cursor: default;
+  cursor: zoom-in;
+  touch-action: none;
+  transition: transform 0.15s ease;
 }
+.lightbox img.zoomed { cursor: grab; }
+.lightbox img.panning { cursor: grabbing; transition: none; }
 .lightbox-close {
   position: absolute;
   top: 20px;
